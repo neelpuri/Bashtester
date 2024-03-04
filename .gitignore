@@ -1,0 +1,6 @@
+
+# Satellite_Emulator Ignores
+Satellite_Emulator/fprime-venv
+
+Satellite_Emulator/SatEm/build-artifacts
+Satellite_Emulator/SatEm/build-fprime-automatic-native

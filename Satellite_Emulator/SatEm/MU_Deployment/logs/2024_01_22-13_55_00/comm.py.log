@@ -1,0 +1,4 @@
+[2024-01-22 13:55:05,457] [INFO] root: Logging system initialized!
+[2024-01-22 13:55:05,457] [INFO] comm: Starting uplinker/downlinker connecting to FSW using Paired-TCP/UDP@0.0.0.0:50000 with FpFramerDeframer
+[2024-01-22 13:55:05,458] [INFO] gds_sender: Client connected to 0.0.0.0:50050
+[2024-01-22 13:55:05,458] [INFO] udp_handler: Server connected to 0.0.0.0:50000

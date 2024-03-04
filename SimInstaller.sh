@@ -45,3 +45,8 @@ fi
 cd Libraries
 chmod u+x LibInstaller.sh
 ./LibInstaller.sh
+
+## Install Satellite Emulator
+cd ../Satellite_Emulator
+chmod u+x SatEmInstaller.sh
+./SatEmInstaller.sh
