@@ -50,3 +50,8 @@ chmod u+x LibInstaller.sh
 cd ../Satellite_Emulator
 chmod u+x SatEmInstaller.sh
 ./SatEmInstaller.sh
+
+## Install Physics Emulator
+cd ../Physics_Emulator
+chmod u+x PhysEmInstaller.sh
+./PhysEmInstaller.sh
