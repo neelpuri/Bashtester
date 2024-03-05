@@ -9,7 +9,12 @@ Satellite_Emulator/fprime-venv
 Satellite_Emulator/SatEm/build-artifacts
 Satellite_Emulator/SatEm/build-fprime-automatic-native
 
-*.pyc
+# Idk why it is still letting the pycache files through
+Satellite_Emulator/SatEm/fprime/Autocoders/Python/src/fprime_ac/__pycache__/
+Satellite_Emulator/SatEm/fprime/Autocoders/Python/src/fprime_ac/generators/__pycache__/
+Satellite_Emulator/SatEm/fprime/Autocoders/Python/src/fprime_ac/models/__pycache__/
+Satellite_Emulator/SatEm/fprime/Autocoders/Python/src/fprime_ac/parsers/__pycache__/
+Satellite_Emulator/SatEm/fprime/Autocoders/Python/src/fprime_ac/utils/__pycache__/
 
 # Physics_Emulator Ignores
 Physics_Emulator/build
